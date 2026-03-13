@@ -1,10 +1,24 @@
-import React from "react"
+import React from 'react'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
-export default function App() {
+import Navbar from './components/Navbar'
+import Home from './pages/Home'
+import About from './pages/About'
+import PracticeAreas from './pages/PracticeAreas'
+import Contact from './pages/Contact'
+
+function App() {
   return (
-    <div className="app">
-      <h1>Abreham Lawyer Website</h1>
-      <p>Start building your site by updating <code>src/App.jsx</code>.</p>
-    </div>
+    <BrowserRouter>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/practice" element={<PracticeAreas />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
+
+export default App
