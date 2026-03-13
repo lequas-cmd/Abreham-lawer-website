@@ -1,0 +1,22 @@
+.contact-container {
+    padding: 4rem 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.contact-container input, 
+.contact-container textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.contact-container button {
+    background-color: #1a1a2e;
+    color: #fff;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+}
+.contact-container button:hover {
+    background-color: #f0a500;
+}
